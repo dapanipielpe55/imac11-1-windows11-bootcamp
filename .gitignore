@@ -1,0 +1,13 @@
+# No subir drivers ni binarios de terceros, ni registros con datos del equipo
+*.exe
+*.dll
+*.sys
+*.msi
+*.pkg
+*.dmg
+*.cab
+*.bin
+*.vhd
+*.log
+imac-drivers/
+respaldo-disco/
